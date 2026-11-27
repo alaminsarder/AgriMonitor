@@ -18,8 +18,6 @@ The system provides user authentication, agricultural record management, automat
 - Persistent Data Storage with MongoDB Atlas (Cloud Database)
 - Easy-to-Use Java Swing GUI
 
-## Video
-https://youtu.be/H7u584VSkHY
 
 ## Tech Stack
 
